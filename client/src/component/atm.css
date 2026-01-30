@@ -1,0 +1,78 @@
+.container{
+    width: 400px;
+    background-color: #F5F2F2;
+    margin: 10px ;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    margin-left: 40%;
+    margin-top: 40px;
+}
+.head{
+    color:#1F1F1F;
+font-size: large;
+    font-weight: bold;
+}
+.input{
+    margin: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    margin-left: 40%;
+    background-color: beige;
+    width: 400px;
+    height: 300px;
+    text-align: center;
+    align-content: center;
+}
+.btn{
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.btn:hover{
+    background-color: grey;
+    border: 1px solid black;
+}
+input{
+    background-color: white;
+    padding: 15px 10px;
+    margin-top: 6px;
+    height: 15px;
+    border-radius: 5px;
+    margin : 10px;
+}
+h2{
+font-size: large;
+font-weight: bold;
+margin-bottom: 10px;
+}
+.logo{
+    margin-top: 10px;
+    display: block;
+    height: 250px;
+    margin-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+
+
+}
+hr {
+  border: none;
+  border-top: 2px dashed black;
+}
+.printdiv{
+    margin-top: 20px;
+}
+.printbtn{
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 20px;
+}
